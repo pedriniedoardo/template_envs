@@ -1,0 +1,10 @@
+{
+  "r-lab.rConsoleType": "Standard R",
+  "r-lab.rConsolePath": "__PROJECT__/.pixi/envs/default/bin/R",
+  "r.rpath.linux": "${workspaceFolder}/.pixi/envs/default/bin/R",
+  "r.lsp.diagnostics": true,
+  "[r]": {
+    "editor.tabSize": 2,
+    "editor.rulers": [80]
+  }
+}

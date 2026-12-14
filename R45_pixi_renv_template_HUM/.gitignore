@@ -1,0 +1,6 @@
+.pixi/*
+!.pixi/config.toml
+.R-lab/
+.Renviron
+.Rhistory
+.RData
